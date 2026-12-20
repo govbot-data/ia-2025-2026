@@ -116,48 +116,6 @@
       "_processing": {
         "log_file_created": "2026-12-07T17:36:35Z"
       }
-    },
-    {
-      "description": "Immediate message. H.J. 12/10.",
-      "date": "2026-12-10",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": []
-    },
-    {
-      "description": "Message from House.",
-      "date": "2026-12-10",
-      "organization_id": "~{\"classification\": \"legislature\"}",
-      "classification": [],
-      "related_entities": []
-    },
-    {
-      "description": "Immediate message. H.J. 12/10.",
-      "date": "2026-12-10",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": []
-    },
-    {
-      "description": "Message from House.",
-      "date": "2026-12-10",
-      "organization_id": "~{\"classification\": \"legislature\"}",
-      "classification": [],
-      "related_entities": []
-    },
-    {
-      "description": "Immediate message. H.J. 12/10.",
-      "date": "2026-12-10",
-      "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
-      "related_entities": []
-    },
-    {
-      "description": "Message from House.",
-      "date": "2026-12-10",
-      "organization_id": "~{\"classification\": \"legislature\"}",
-      "classification": [],
-      "related_entities": []
     }
   ],
   "sponsorships": [
