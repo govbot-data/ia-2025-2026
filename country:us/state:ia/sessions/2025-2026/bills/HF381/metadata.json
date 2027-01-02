@@ -262,6 +262,8 @@
   "_processing": {
     "logs_latest_update": "2026-09-29T12:13:47Z",
     "text_extraction_latest_update": "2026-12-12T22:08:55.878559Z",
-    "text_extraction_from_logs_update": "2026-09-29T12:13:47Z"
+    "text_extraction_from_logs_update": "2026-09-29T12:13:47Z",
+    "text_extraction_from_content_update": "versions-not-held",
+    "substance_rebuild": "ia/2025-2026:2027-01-02-ia-resolutions"
   }
 }

@@ -177,6 +177,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-10T07:17:51Z",
     "text_extraction_latest_update": "2026-12-12T22:01:36.129479Z",
-    "text_extraction_from_logs_update": "2026-08-10T07:17:51Z"
+    "text_extraction_from_logs_update": "2026-08-10T07:17:51Z",
+    "substance_rebuild": "ia/2025-2026:2027-01-02-ia-resolutions"
   }
 }
